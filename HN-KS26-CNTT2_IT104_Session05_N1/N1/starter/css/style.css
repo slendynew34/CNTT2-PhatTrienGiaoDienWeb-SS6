@@ -1,0 +1,28 @@
+body {
+  font-family: Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #FAF8F0;
+}
+
+h1 {
+  color: #1B5E20;
+}
+
+h2 {
+  color: #276847;
+}
+
+strong {
+  color: #8B0000;
+}
+
+blockquote {
+  font-style: italic;
+  background-color: rgba(27, 94, 32, 0.08);
+}
+
+footer {
+  color: #333333;
+  text-align: center;
+}
